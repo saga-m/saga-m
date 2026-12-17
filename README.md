@@ -15,6 +15,9 @@ Hi there, I'm Saga Maher 👋<br><br>Flutter Developer | Mobile App Development<
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=saga-m&theme=shadow_blue&no-frame=false&no-bg=true&margin-w=4)
 
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
 ---
 [![](https://komarev.com/ghpvc/?username=saga-m&icon=0&color=0)](https://visitcount.itsvg.in)
 
