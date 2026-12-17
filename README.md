@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there, I'm Saga Maher 👋<br><br>Flutter Developer | Mobile App Development<br><br>I’m a Computer Science graduate passionate about building clean, user-friendly, and scalable mobile applications using Flutter and Dart.<br><br>I enjoy turning ideas and designs into functional applications, integrating APIs and Firebase services, and writing maintainable code using modern development practices.<br><br>🔭 Currently focusing on Flutter development and building real-world applications.<br><br>🌱 Improving my skills in Clean Architecture, State Management, and Mobile App Development.<br><br>🤝 Interested in collaborating on Flutter and open-source projects.<br><br>💡 Always learning and exploring new technologies.
+🔭 Currently focusing on Flutter development and building real-world applications.<br><br>🌱 Improving my skills in Clean Architecture, State Management, and Mobile App Development.<br><br>🤝 Interested in collaborating on Flutter and open-source projects.<br><br>💡 Always learning and exploring new technologies.
 
 
 ## 🌐 Socials:
